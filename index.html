@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Android Log Viewer</title>
+  <style>
+    body { font-family: monospace; background: #121212; color: #eee; padding: 10px; }
+    #logs { white-space: pre-wrap; height: 90vh; overflow-y: scroll; border: 1px solid #444; padding: 10px; background: #1e1e1e; }
+    #logs span.error { color: #ff5555; }
+    #logs span.warning { color: #ffcc00; }
+    #logs span.info { color: #50fa7b; }
+    button { margin-bottom: 10px; padding: 5px 10px; }
+  </style>
+</head>
+<body>
+  <div>
+    <input id="filter" type="text" placeholder="Filtrar por texto o tag..." style="width: 50%;" />
+    <button onclick="startLogcat()">Iniciar Logcat</button>
+    <button onclick="stopLogcat()">Detener Logcat</button>
+    <button onclick="clearLogs()">Limpiar</button>
+  </div>
+  <div id="logs"></div>
+  <script src="renderer.js"></script>
+</body>
+
+</html>
